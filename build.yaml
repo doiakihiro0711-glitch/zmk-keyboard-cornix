@@ -49,6 +49,7 @@ include:
     artifact-name: reset_nicenano_nosd
   - board: xiao_ble//zmk        # ← xiao_ble から変更
     shield: cornix_prospector prospector_adapter
+    snippet: studio-rpc-usb-uart
     artifact-name: cornix_dongle_prospector
   - board: xiao_ble//zmk
     shield: settings_reset
